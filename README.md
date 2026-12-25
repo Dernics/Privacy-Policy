@@ -1,1 +1,1 @@
-# Privacy-Policy---THE-PLAY-HUB
+# Privacy-Policy THE-PLAY-HUB
